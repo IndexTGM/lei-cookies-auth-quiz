@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+  <div class="topbar">
+
+    <h2>Welcome, <span id="name"></span></h2>
+
+    <!-- page color switcher -->
+    <div>
+      <select id="theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+      <button id="logout">Logout</button>
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <!-- student info -->
+    <div class="box">
+      <h3>Student Info</h3>
+      <p><b>Username:</b> <span id="username"></span></p>
+      <p><b>Full Name:</b> <span id="fullname"></span></p>
+      <p><b>DLSU ID:</b> <span id="id"></span></p>
+      <p><b>Degree:</b> <span id="degree"></span></p>
+      <p><b>Term:</b> <span id="term"></span></p>
+    </div>
+
+    <!-- scheds -->
+    <div class="box">
+      <h3>Class Schedule</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Title</th>
+            <th>Day</th>
+            <th>Time</th>
+            <th>Room</th>
+          </tr>
+        </thead>
+        <tbody id="schedule"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
